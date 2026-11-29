@@ -11,6 +11,23 @@
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
 
+## 2026-11-29 — Separate general-purpose GoatCounter account selected (Edu + Codex)
+
+The owner chose a new general-purpose GoatCounter account using a normal or bot email;
+the project-specific analytics account will stay separate. This supersedes the account
+sign-in approach in the preceding entry. The built-in browser is prepared at
+https://www.goatcounter.com/signup with first-site code `brazil-open-data-index` and
+domain `brazil-open-data-index.vercel.app`; nothing has been submitted or created.
+Waiting on: owner email selection and manual signup (password, human verification and submission).
+Review date: 2026-11-29. Next action: finish signup, then verify live page views and existing
+click events in https://brazil-open-data-index.goatcounter.com/.
+Completion criteria: separate account owns the required site, live counts are visible,
+and project checks pass. bodi-1 stays in progress.
+Checks: signup fields inspected; documentation-only update passes `git diff --check`.
+The earlier session's `./scripts/check.sh` passed; no application code changed since.
+Deployed: no app change; analytics activation pending. Rollback: standard git revert.
+Open: email selection, signup, live-count verification. Notion: done (maintenance log).
+
 ## 2026-11-29 — GoatCounter setup awaiting account sign-in (Edu + Codex)
 
 bodi-1 is in progress. The built-in browser confirmed that
