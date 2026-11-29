@@ -2,7 +2,7 @@
 
 | ID | Item | Stage | Updated | Link |
 |---|---|---|---|---|
-| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | deployed | 2026-11-15 | |
+| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | in progress | 2026-11-29 | https://brazil-open-data-index.goatcounter.com |
 | bodi-2 | Create Notion integration "project-kit sync" and set NOTION_TOKEN secret (here and project-kit) | captured | 2026-11-15 | |
 | bodi-3 | Re-check ANTT, GeoSGB and MDS VIS DATA links (were down on 2026-11-15) | captured | 2026-11-15 | |
 | bodi-4 | 9 CSV rows still hold several URLs/notes in one cell (cards use the first URL) | captured | 2026-11-15 | |
@@ -10,6 +10,22 @@
 
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
+
+## 2026-11-29 — GoatCounter setup awaiting account sign-in (Edu + Codex)
+
+bodi-1 is in progress. The built-in browser confirmed that
+https://brazil-open-data-index.goatcounter.com/ returns HTTP 400: no site at this domain.
+The existing production tag already targets the correct `/count` endpoint; no app code change is needed.
+The existing account sign-in is https://soroja.goatcounter.com/user/new.
+Waiting on: project owner sign-in in the built-in browser. Review date: 2026-11-29.
+Next action: after sign-in, add site code `brazil-open-data-index` for
+https://brazil-open-data-index.vercel.app under the existing account, then verify a live
+page view and existing click events are accepted and visible in the dashboard.
+Completion criteria: site exists under the owner's account, live counts work, and project checks pass.
+Corrected the stale `.project-home.json` repo owner to `educrvz`, matching origin, GitHub and ADR 0002.
+Checks: `./scripts/check.sh` PASS (144 sources, production build; npm audit: 0 vulnerabilities).
+Deployed: no app change; analytics activation remains pending. Rollback: standard git revert for documentation.
+Open: account sign-in, site creation and live-count verification. Notion: done (maintenance log).
 
 ## 2026-11-28 — Items table for Supervisor (Claude Sonnet, Supervisor U12)
 The table at the top lists open items by stage (captured, in progress, fixed, deployed, tested, dropped).

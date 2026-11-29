@@ -1,7 +1,7 @@
 {
   "slug": "brazil-open-data-index",
   "name": "Brazil Open Data Index",
-  "repo": "dccrvz/brazil-open-data-index",
+  "repo": "educrvz/brazil-open-data-index",
   "registry": "https://github.com/dccrvz/project-kit/blob/main/projects.json",
   "vault": "none (no secrets)",
   "home_since": "2026-11-15",
