@@ -48,7 +48,7 @@ public portfolio piece for DC Cruz. Anyone can propose a source by pull request.
 |---|---|---|---|
 | GitHub | Code, pull requests, CI | `educrvz/brazil-open-data-index` (public) | Edu's GitHub |
 | Vercel | Hosting + edge middleware | team `educrvzs-projects`, project `brazil-open-data-index` | Edu's Vercel |
-| GoatCounter | Cookieless page views + click events (Source/Docs links, CSV download, language) | site code `brazil-open-data-index` (https://brazil-open-data-index.goatcounter.com) | Edu's GoatCounter login |
+| GoatCounter | Cookieless page views + click events (Source/Docs links, CSV download, language) | site code `brazil-open-data-index` (https://brazil-open-data-index.goatcounter.com) | Owner's separate general-purpose GoatCounter account (ADR 0003); credentials outside git |
 | Notion | Projects row synced by `notion-signal` (Last push / commit / deploy) | integration "project-kit sync", Projects database | `NOTION_TOKEN` repo Actions secret |
 
 ## Where everything is

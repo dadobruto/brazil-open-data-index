@@ -6,5 +6,6 @@ Never rewrite an old decision. Write a new one that supersedes it and mark the o
 
 | # | Decision | Date | Status |
 |---|---|---|---|
+| 0003 | [Use a separate general-purpose analytics account](0003-separate-analytics-account.md) | 2026-11-29 | Accepted |
 | 0002 | [Keep the repo public under educrvz](0002-public-repo-under-educrvz.md) | 2026-11-15 | Accepted |
 | 0001 | [One project home](0001-one-project-home.md) | 2026-11-15 | Accepted |

@@ -56,6 +56,16 @@ Write what happened in `PROGRESS.md`.
   Page views count automatically; events are paths starting with `source/`, `docs/`,
   `download/` and `language/` (see `trackEvent` in `src/main.jsx`). GoatCounter ignores
   localhost and headless browsers, so test it on the live site in a normal browser.
+- GoatCounter site activated and verified on 2026-11-29 under the separate general-purpose
+  account (ADR 0003). No analytics API key is needed by the app. Use the owner-managed login;
+  keep the email and password out of this public repository.
+- To verify counts: open production in a normal or built-in browser, switch language,
+  click a Source link, a Docs link and CSV. Allow roughly a minute for aggregation,
+  then reload the dashboard and check `/`, `language/`, `source/`, `docs/` and
+  `download/sources-csv`. The verification generated one entry of each type.
+  A successful count request returns HTTP 200; dashboard entries prove ingestion.
+- Account-email confirmation is still pending (bodi-6). The owner must click the signup
+  email and check that the verification banner disappears; counts already work.
 - Alerts: none.
 
 ## Secrets inventory

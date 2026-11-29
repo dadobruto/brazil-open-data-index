@@ -2,14 +2,37 @@
 
 | ID | Item | Stage | Updated | Link |
 |---|---|---|---|---|
-| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | in progress | 2026-11-29 | https://brazil-open-data-index.goatcounter.com |
+| bodi-1 | Create the GoatCounter site `brazil-open-data-index` (counts are rejected until it exists) | fixed | 2026-11-29 | https://brazil-open-data-index.goatcounter.com |
 | bodi-2 | Create Notion integration "project-kit sync" and set NOTION_TOKEN secret (here and project-kit) | captured | 2026-11-15 | |
 | bodi-3 | Re-check ANTT, GeoSGB and MDS VIS DATA links (were down on 2026-11-15) | captured | 2026-11-15 | |
 | bodi-4 | 9 CSV rows still hold several URLs/notes in one cell (cards use the first URL) | captured | 2026-11-15 | |
 | bodi-5 | Re-check all links every few months (`npm run check:links`) | captured | 2026-11-15 | |
+| bodi-6 | Confirm GoatCounter account email; see latest log for handoff and criteria | captured | 2026-11-29 | https://brazil-open-data-index.goatcounter.com/ |
 
 Dated log of every change, newest first. Each entry says what changed, why, which checks
 ran, whether it was deployed, and what is still open. Format: see `AGENTS.md`.
+
+## 2026-11-29 — GoatCounter site active and live counts verified (Edu + Codex)
+
+Completed bodi-1: the owner created site `brazil-open-data-index` under a separate
+general-purpose account. The production tag already matched; no application code changed.
+Verified in the built-in browser on https://brazil-open-data-index.vercel.app/:
+`count.js` loaded with HTTP 200 and the live `/count` request returned HTTP 200.
+The dashboard https://brazil-open-data-index.goatcounter.com/ then showed five recorded
+entries: `/`, `language/en`, `source/portal-brasileiro-de-dados-abertos-dados-gov-br`,
+`docs/portal-brasileiro-de-dados-abertos-dados-gov-br`, and `download/sources-csv`.
+These are verification traffic, not evidence of five real visitors.
+Checks: `./scripts/check.sh` PASS (144 sources, production build; npm audit: 0 vulnerabilities);
+`git diff --check` PASS. bodi-1 Stage = fixed; Updated = 2026-11-29.
+Updated CONTEXT, RUNBOOK and ADR 0003 with account separation and verification steps;
+no email address, password, API key or login token is stored in the public repo.
+Deployed: analytics live through the existing production tag; this commit only updates docs.
+Rollback: standard git revert for docs; do not remove the live analytics site.
+Open: bodi-6 tracks the remaining account-email confirmation banner. Waiting on: project
+owner to click the signup verification email. Review date: 2026-11-30.
+Next action: confirm the email, then check that the banner disappears from the dashboard.
+Completion criteria for bodi-6: dashboard no longer requests email verification.
+Counts already work while that follow-up is pending. Notion: done (maintenance log).
 
 ## 2026-11-29 — Separate general-purpose GoatCounter account selected (Edu + Codex)
 
